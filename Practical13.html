@@ -1,0 +1,54 @@
+                                    <!--Handle HTML form Validation using
+                                      JavaScript events like onsubmit, oninput, 
+                                      and use alert() for feedback.-->
+  
+<html>
+<head>
+    <title>Login Validation</title>
+    <script>
+       
+        function checkPassword() {
+            let pass = document.getElementById("password").value;
+            if (pass.length < 6) {
+                alert("Password must be at least 6 characters");
+            }
+        }
+
+        
+        function checkForm() {
+            let user = document.getElementById("username").value;
+            let pass = document.getElementById("password").value;
+
+            if (user == "") {
+                alert("Username is required");
+                return false;
+            }
+
+            if (pass == "") {
+                alert("Password is required");
+                return false;
+            }
+
+            alert("Login successful!");
+            return true;
+        }
+    </script>
+</head>
+
+<body>
+    <h2>Login Form</h2>
+
+    <form onsubmit="return checkForm()">
+        Username:
+        <input type="text" id="username">
+        <br><br>
+        
+        Password:
+        <input type="password" id="password" oninput="checkPassword()">
+        <br><br>
+
+        <input type="submit" value="Login">
+    </form>
+</body>
+</html>
+                                   

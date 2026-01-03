@@ -1,0 +1,91 @@
+<html >
+<head>
+    
+    <title>Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        form {
+            max-width: 400px;
+            margin: auto;
+            padding: 20px;
+            background: #fff;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        input, select, button {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .checkbox-group, .radio-group {
+            margin-bottom: 15px;
+        }
+        .checkbox-group label, .radio-group label {
+            display: inline-block;
+            margin-right: 10px;
+            font-weight: normal;
+        }
+        button {
+            background-color:black ;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color:black;
+        }
+    </style>
+</head>
+<body>
+    <h1> HTML Form</h1>
+    <form action="/submit" method="post">
+        
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        
+        <div class="radio-group">
+            <label>Gender:</label>
+            <label><input type="radio" name="gender" value="male" required> Male</label>
+            <label><input type="radio" name="gender" value="female"> Female</label>
+            <label><input type="radio" name="gender" value="other"> Other</label>
+            
+        </div>
+
+       
+        <div class="checkbox-group">
+            <label>Hobbies:</label>
+            <label><input type="checkbox" name="hobbies" value="Typing"></label>
+            <label><input type="checkbox" name="hobbies" value="Desgining"></label>
+            <label><input type="checkbox" name="hobbies" value="Marketing"></label>
+            
+        </div>
+
+       
+        <label for="country">Country:</label>
+        <select id="country" name="country" required>
+            <option value="">Select your country</option>
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="dubai">Dubai</option>
+            <option value="australia">Australia</option>
+            <option value="china">China</option>
+        </select>
+
+        
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
